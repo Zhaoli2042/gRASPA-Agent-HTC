@@ -1,0 +1,12 @@
+#!/bin/bash
+interval=100
+#for i in 0 1 2 3 4; do
+#for i in 5 6 7 8 9 10 11 12 13 14 15 16 17 18 19 20; do
+for ((i = 21; i <= 40; i++)); do
+  cp temp_sim_input simulation.input
+  START=$(echo "$i * $interval" | bc)
+  EENNDD=$(echo "($i + 1) * $interval - 1" | bc)
+  sed -i 's/START/'$START'/g' simulation.input
+  sed -i 's/END/'$EENNDD'/g' simulation.input
+  ./nvc_main.x
+done

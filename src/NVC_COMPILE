@@ -1,0 +1,19 @@
+#!/bin/bash
+
+rm -f nvc_main.x
+
+CXX="nvc++"
+
+LINKFLAG="-L/usr/lib64/ -L/opt/local/lib/gcc11/"
+
+# -gpu=ccXX must match the target GPU compute capability:
+#   3090   -> cc86  (Ampere)
+#   A100   -> cc80
+#   4090   -> cc89  (Ada)
+#   H100   -> cc90  (Hopper)
+# A multi-arch fatbin is fine: -gpu=cc80,cc86,cc89,cc90
+NVCFLAG="-O3 -std=c++20 -gpu=cc89 -Minline -fopenmp -cuda -Xptxas=-v -Wall -Wextra"
+
+$CXX $NVCFLAG $LINKFLAG main.cpp -o nvc_main.x
+
+rm -f *.o

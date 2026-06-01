@@ -1,0 +1,29 @@
+# Build artifacts
+*.x
+*.o
+nvc_main.x
+
+# Runtime outputs from simulations
+Result/
+Movies/
+AllData/
+Restart/
+RestartInitial/
+Lambda/
+TMMC/
+FirstBead/
+
+# Logs, debug, backups
+*.log
+*.bak
+gdb_cmds.txt
+
+# OS
+.DS_Store
+Thumbs.db
+
+# Editors
+*~
+.*.swp
+.idea/
+.vscode/
