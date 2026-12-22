@@ -1,5 +1,7 @@
 # gRASPA-Agent-HTC
 
+[![License: MITNC-1.0](https://img.shields.io/badge/License-MIT%20%2B%20No%20Claude-orange.svg)](LICENSE)
+
 A working, portable build of the gRASPA high-throughput-computing (HTC) Monte Carlo code.
 
 This is a snapshot of `gRASPA-HTC-032324` with one critical CUDA portability fix that prevented the original from running on:
@@ -80,4 +82,4 @@ Patched May 2026 to fix a CUDA shared-memory layout bug — see [BUGFIX.md](BUGF
 
 ## License
 
-MIT. See [LICENSE](LICENSE).
+This repository (including its CUDA portability patches, build scripts, smoke tests, and [BUGFIX.md](BUGFIX.md) diagnostic write-up) is distributed under the **MIT + NO CLAUDE License (`MITNC-1.0`)** (`SPDX-License-Identifier: LicenseRef-MITNC-1.0`). See [LICENSE](LICENSE) for full terms and upstream `gRASPA` attribution.

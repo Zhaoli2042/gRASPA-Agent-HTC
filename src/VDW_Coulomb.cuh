@@ -1,3 +1,6 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+// Copyright (c) 2026 Zhao Li (CUDA portability modifications under MITNC-1.0)
+
 #include "Ewald_Energy_Functions.h"
 
 //Copied directly from RASPA2 :(

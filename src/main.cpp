@@ -1,3 +1,5 @@
+// SPDX-License-Identifier: LicenseRef-MITNC-1.0
+
 #include <stdio.h>
 #include <math.h>
 #include <cstdlib>
